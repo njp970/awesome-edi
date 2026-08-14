@@ -21,6 +21,7 @@ Pull Requests welcome! Feel free to email us at team@stedi.com or log an issue o
 - [EDI Guide Catalog (Stedi)](https://www.stedi.com/edi/catalog) - An open directory of the most-requested Stedi Guides, interactive EDI specifications that let you instantly validate EDI documents.
 - [EDI X12 Tree-sitter grammar](https://github.com/hugginsio/tree-sitter-x12) - A [tree-sitter](https://github.com/tree-sitter/tree-sitter) grammar for EDI X12.
 - [EDI X12 extension for Zed](https://github.com/hugginsio/zed-edi) - Basic syntax highlighting extension for the [Zed](https://github.com/zed-industries/zed) code editor.
+- [PunchOut Sandbox](https://punchoutsandbox.com) - a free hosted virtual supplier for testing buyer-side cXML PunchOut and SAP OCI integrations. Validates documents against the real cXML DTDs, and shows what each buyer platform silently truncates, rounds or defaults on ingestion. [Source](https://github.com/njp970/punchoutsandbox).
 
 ## Related services and libraries
 *Things you might need when building an EDI system*
